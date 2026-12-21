@@ -1,18 +1,14 @@
 {
-  "name": "momo-loans-rwanda",
+  "name": "momo-loans",
   "version": "1.0.0",
-  "private": true,
-  "description": "MoMo Loans Rwanda — Digital loan origination system with MTN MoMo verification, EN/RW localization, admin dashboard, and Telegram review hub.",
+  "description": "MoMo Loans web application with Telegram approval workflow",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node --watch server.js"
+    "start": "node server.js"
   },
   "dependencies": {
-    "@supabase/supabase-js": "^2.49.1",
-    "dotenv": "^16.4.7",
-    "express": "^4.21.2",
-    "zod": "^3.24.2"
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
   },
   "engines": {
     "node": ">=18.0.0"
